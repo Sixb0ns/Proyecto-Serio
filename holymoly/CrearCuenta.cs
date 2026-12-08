@@ -20,7 +20,7 @@ namespace holymoly
 	/// </summary>
 	public partial class CrearCuenta : Form
 	{
-		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + Application.StartupPath+ @"Sistema.mdb";
+		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=datosuser.mdb;";
 		public CrearCuenta()
 		{
 			//
@@ -67,24 +67,21 @@ namespace holymoly
 			using(OleDbConnection conn= new OleDbConnection(cadenaConexion)){
 				try{
 					conn.Open();
-					string query= "SELECT COUNT(*) FROM datosuser WHERE usuario =? AND contraseña=?";
+					string query= "INSERT INTO USUARIOS (usuario,contraseña) VALUES (?,?)";
 					using(OleDbCommand cmb= new OleDbCommand(query,conn)){
 						cmb.Parameters.AddWithValue("@usuario", txtUsername.Text.Trim());
 						cmb.Parameters.AddWithValue("@Ccontraseña",txtPassword.Text.Trim());
-						int coincidencias= Convert.ToInt32(cmb.ExecuteScalar());
-						if (coincidencias>0){
-							MessageBox.Show("¡Bienvenido al sistema!\n Usuario:¡ "+ txtUsername.Text + "!\n Bienvenido al sistema.","Usuario Creado", MessageBoxButtons.OK,MessageBoxIcon.Information);
-								
-						}
-						else{
-							MessageBox.Show("Este usuario ya existe!","Usuario repetido!", MessageBoxButtons.OK,MessageBoxIcon.Information);
-							return;}	
+						cmb.ExecuteNonQuery();
+						MessageBox.Show("usuario creado correctamente!", "Nacimiento", MessageBoxButtons.OK,MessageBoxIcon.Information);
 					}
 				}
-					catch{
-						
+					catch (Exception ex) {
+					    MessageBox.Show("Error de conexión: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
 					}
 				}
+			txtUsername.Clear();
+			txtPassword.Clear();
+			txtUsername.Focus();
 			}
 		}
 	}
