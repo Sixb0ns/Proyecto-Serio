@@ -51,20 +51,18 @@ namespace holymoly
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(18, 14);
-			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label1.Location = new System.Drawing.Point(12, 9);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(150, 35);
+			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "Username";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(20, 62);
-			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label2.Location = new System.Drawing.Point(13, 40);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(150, 35);
+			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "Password";
 			this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -73,10 +71,9 @@ namespace holymoly
 			// 
 			this.btnIngresar.Image = ((System.Drawing.Image)(resources.GetObject("btnIngresar.Image")));
 			this.btnIngresar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			this.btnIngresar.Location = new System.Drawing.Point(294, 102);
-			this.btnIngresar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.btnIngresar.Location = new System.Drawing.Point(180, 86);
 			this.btnIngresar.Name = "btnIngresar";
-			this.btnIngresar.Size = new System.Drawing.Size(112, 46);
+			this.btnIngresar.Size = new System.Drawing.Size(99, 45);
 			this.btnIngresar.TabIndex = 2;
 			this.btnIngresar.Text = "Ingresar";
 			this.btnIngresar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -85,29 +82,26 @@ namespace holymoly
 			// 
 			// txtUsername
 			// 
-			this.txtUsername.Location = new System.Drawing.Point(130, 15);
-			this.txtUsername.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.txtUsername.Location = new System.Drawing.Point(87, 10);
 			this.txtUsername.Name = "txtUsername";
-			this.txtUsername.Size = new System.Drawing.Size(276, 26);
+			this.txtUsername.Size = new System.Drawing.Size(185, 20);
 			this.txtUsername.TabIndex = 3;
 			// 
 			// txtPassword
 			// 
-			this.txtPassword.Location = new System.Drawing.Point(130, 66);
-			this.txtPassword.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.txtPassword.Location = new System.Drawing.Point(87, 43);
 			this.txtPassword.Name = "txtPassword";
 			this.txtPassword.PasswordChar = '*';
-			this.txtPassword.Size = new System.Drawing.Size(276, 26);
+			this.txtPassword.Size = new System.Drawing.Size(185, 20);
 			this.txtPassword.TabIndex = 4;
 			// 
 			// btnNuevouser
 			// 
 			this.btnNuevouser.Image = ((System.Drawing.Image)(resources.GetObject("btnNuevouser.Image")));
 			this.btnNuevouser.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			this.btnNuevouser.Location = new System.Drawing.Point(264, 158);
-			this.btnNuevouser.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.btnNuevouser.Location = new System.Drawing.Point(180, 137);
 			this.btnNuevouser.Name = "btnNuevouser";
-			this.btnNuevouser.Size = new System.Drawing.Size(149, 46);
+			this.btnNuevouser.Size = new System.Drawing.Size(99, 30);
 			this.btnNuevouser.TabIndex = 5;
 			this.btnNuevouser.Text = "Crear Cuenta";
 			this.btnNuevouser.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -116,10 +110,9 @@ namespace holymoly
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(13, 164);
-			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label3.Location = new System.Drawing.Point(13, 141);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(250, 35);
+			this.label3.Size = new System.Drawing.Size(167, 23);
 			this.label3.TabIndex = 6;
 			this.label3.Text = "No tienes user? Crea una cuenta:";
 			this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -130,9 +123,9 @@ namespace holymoly
 			// 
 			// MainForm
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(426, 226);
+			this.ClientSize = new System.Drawing.Size(284, 173);
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.btnNuevouser);
 			this.Controls.Add(this.txtPassword);
@@ -140,7 +133,6 @@ namespace holymoly
 			this.Controls.Add(this.btnIngresar);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
-			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "MainForm";
 			this.Text = "holymoly";
 			((System.ComponentModel.ISupportInitialize)(this.erpError)).EndInit();

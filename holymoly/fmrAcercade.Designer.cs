@@ -47,9 +47,10 @@ namespace holymoly
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(12, 36);
+			this.pictureBox1.Location = new System.Drawing.Point(8, 23);
+			this.pictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.pictureBox1.Name = "pictureBox1";
-			this.pictureBox1.Size = new System.Drawing.Size(118, 105);
+			this.pictureBox1.Size = new System.Drawing.Size(79, 68);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pictureBox1.TabIndex = 0;
 			this.pictureBox1.TabStop = false;
@@ -57,26 +58,29 @@ namespace holymoly
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Palatino Linotype", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(136, 36);
+			this.label1.Location = new System.Drawing.Point(91, 23);
+			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(259, 54);
+			this.label1.Size = new System.Drawing.Size(189, 43);
 			this.label1.TabIndex = 1;
 			this.label1.Text = "Edwin Izquierdo Anguiano -  ÆI Axis -";
 			// 
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(12, 9);
+			this.label2.Location = new System.Drawing.Point(8, 6);
+			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(250, 23);
+			this.label2.Size = new System.Drawing.Size(167, 15);
 			this.label2.TabIndex = 2;
 			this.label2.Text = "Miembros del equipo:";
 			// 
 			// btnRegresar
 			// 
-			this.btnRegresar.Location = new System.Drawing.Point(611, 216);
+			this.btnRegresar.Location = new System.Drawing.Point(407, 140);
+			this.btnRegresar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.btnRegresar.Name = "btnRegresar";
-			this.btnRegresar.Size = new System.Drawing.Size(103, 45);
+			this.btnRegresar.Size = new System.Drawing.Size(69, 29);
 			this.btnRegresar.TabIndex = 11;
 			this.btnRegresar.Text = "Cerrar";
 			this.btnRegresar.UseVisualStyleBackColor = true;
@@ -84,13 +88,14 @@ namespace holymoly
 			// 
 			// fmrAcercade
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(726, 273);
+			this.ClientSize = new System.Drawing.Size(484, 177);
 			this.Controls.Add(this.btnRegresar);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.pictureBox1);
+			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.Name = "fmrAcercade";
 			this.Text = "fmrAcercade";
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
