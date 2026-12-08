@@ -36,12 +36,16 @@ namespace holymoly
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.SuspendLayout();
 			// 
 			// fmrExtras
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "fmrExtras";
+			this.ClientSize = new System.Drawing.Size(448, 337);
 			this.Name = "fmrExtras";
+			this.Text = "fmrExtras";
+			this.ResumeLayout(false);
 		}
 	}
 }
