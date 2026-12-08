@@ -34,5 +34,10 @@ namespace holymoly
 			fmrAcercade de= new fmrAcercade();
 			de.ShowDialog();
 		}
+		
+		void MiCuentaToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
