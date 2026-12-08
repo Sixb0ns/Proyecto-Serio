@@ -117,4 +117,39 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="btnIngresar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACHklE
+        QVRYR+WXPWsUURSGr8ZohsXMamGVbpdd5ikC8SMIRgISA9qkCHaKEQslEPAH2GmriIUQsFLEQBp/hVho
+        kTIIWkQUFKMmIoYQlWPOmOHuGWY2e6fywMPC7j3nfed+nLnrXBcBpBwAEmASOAs0gX75rbLICE8Dz4C3
+        wHdgHXgNLADngX3Bjaj4IeCeiv7O4QtwCzgYzISK7wfuAluGqM8mcBPYG8SEGpgCvhlieXwExno2oOKy
+        pouGSBEPgD09mVADQ8CyIVDEK+BwCAMngTVDoIj3QDuEgRO6u32BIla0P/hly4caOAIsGQJFPAcGQxiQ
+        4/TQECjitub7ZbsLLXIK+GCI5CFdcrhncQk1IMdprqALpsh+uRTk6dPQYvKyuQ58MkRT3gEXgb7Q4gPA
+        GWBeu5wvnDUgYyY0xy9XPtIpBI4BT7tsxTL2CTCyq6XQJJnGGd1QvkBZJFf2Q/klyYjf6PKp8/gKzJYy
+        kZn2y7vsfnmIieKToQOOAm+MIr0iyyH7yZfdDhWXi8djIzkUj/Ra58v/M3Aa+GwkhkKWdbzDQGbt7xtJ
+        obnTsRf0ixh4YSSE5mXHRUUNHAdWjYTQyIkYtQzIH4yfRkJoNoBzloErxuAq+JUkifSZHQPtdts1m81r
+        SZL8HSSfVZDWbjQaV1ut1o6BWq3moii6EMfxer1e/xHHcSVo7bUoiqZE04/YOTfmnBuvGNEY9MX/3/gD
+        PRYQ8gdtZBAAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnNuevouser.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
+        YQUAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAIUSURBVFhH7ZbLS9xQFIf9m7QiiBvdWYR2I+JGtLWgdCGW
+        CjIURFREqKWDoxi046NEYxyfw1TaJDozwcTSBwjiQgbfMuhotSuXp5xCbuZ6ZqKxxrqYA98m93J+X04S
+        bvLycpWrh1JqzMjX4ubgctyc8hJVN4TPul5AwlXdvNR0E+4DzOIk0OrqJq/BTCaAo7EWtrb3IHV+AacX
+        v7Ny8uscvq9vkKbuMGQmoMSMaWshPTx5egZSWIF3QxOgrX7jJBK7+6zZmDwDfcFRDrxGQ20U3Zi2BXRb
+        wArYOUxCVYMPHpXXMDref2CCib2DfxJQ46shR4FOf5ALt1hZ+0EEboOjwOFxCsoqG0k40todIAJ4x21v
+        ex3BPTcWCEU0EmxRWF4DR8cpTmDu0xeQ5sOO4J4bC2wmdqDkaT0JR160dJEJ3LkA4usZIOGIon8lAnf+
+        CJDo2k8ofMyHV798k/EruA3XCiA9A+MsvPjJc9jY2mZrngokU2ewFDWhqa2XmwB+mjgZnIJnAv7gFJRW
+        NpBnn05Vow+kRf6lcktGATVukLBs1DW3k6ZuyCpQVFFLwjJR/7qDNHUDL5B2GHX5h+HZq/a/d+jEmLxA
+        mroBM5lAWF1hx/F9sags28exIElCRIuSTV4R0WIgSLL9Q9L3Ucrvn5i8HAnNwvjcgqeMzMwCZvlFkf8v
+        xAsBURQCoih7jEDCc5Wr/1l/ADSSt5e33bsFAAAAAElFTkSuQmCC
+</value>
+  </data>
+  <metadata name="erpError.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
 </root>

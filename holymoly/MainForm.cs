@@ -29,5 +29,42 @@ namespace holymoly
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		private bool comprobarcontraseña(){
+			if(string.IsNullOrWhiteSpace(txtPassword.Text)){
+				erpError.SetError(txtPassword,"Campos Vacios!");
+				return false;
+			}
+			else{
+				erpError.SetError(txtPassword,"");
+				return true;
+			}
+		}
+		
+		private bool comprobaruser(){
+			if(string.IsNullOrWhiteSpace(txtUsername.Text)){
+				erpError.SetError(txtUsername,"CamposVacios!");
+				return false;
+			}
+			else{
+				erpError.SetError(txtPassword,"");
+				return true;
+			}
+		}
+		
+		void BtnIngresarClick(object sender, EventArgs e)
+		{
+			if(comprobarcontraseña()==false) return;
+			if(comprobaruser()==false) return;
+			
+			MDI mainprincipal = new MDI();
+			mainprincipal.Show();
+			this.Hide();
+		}
+		
+		void BtnNuevouserClick(object sender, EventArgs e)
+		{
+			CrearCuenta xd= new CrearCuenta();
+			xd.ShowDialog();
+		}
 	}
 }
