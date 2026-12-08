@@ -33,5 +33,10 @@ namespace holymoly
 		{
 			this.Close();
 		}
+		
+		void FmrAcercadeLoad(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
