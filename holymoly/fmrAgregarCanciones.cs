@@ -28,5 +28,10 @@ namespace holymoly
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void PictureBox1Click(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
