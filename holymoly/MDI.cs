@@ -31,42 +31,56 @@ namespace holymoly
 		
 		void TsbAcercadeClick(object sender, EventArgs e)
 		{
-			fmrAcercade f = new fmrAcercade();
-			f.MdiParent=this;
-			f.WindowState=FormWindowState.Maximized;
-			f.Show();
+			Form formabierto = Application.OpenForms["fmrAcercade"];
+			if(formabierto!=null){
+				formabierto.BringToFront();
+				formabierto.Activate();
+			}
+			else{
+				fmrAcercade f = new fmrAcercade();
+				f.MdiParent=this;
+				f.WindowState=FormWindowState.Maximized;
+				f.Show();
+			}
 		}
 		
 		void TsbCerrarSesionClick(object sender, EventArgs e)
 		{
 			MainForm f = new MainForm();
-			f.MdiParent=this;
-			f.WindowState=FormWindowState.Maximized;
 			f.Show();
+			this.Close();
 		}
 		
 		void TsbañadirClick(object sender, EventArgs e)
 		{
-			fmrAgregarCanciones f = new fmrAgregarCanciones();
-			f.MdiParent=this;
-			f.WindowState=FormWindowState.Maximized;
-			f.Show();
-		}
-		
-		void TsbBorrarClick(object sender, EventArgs e)
-		{
-			fmrExtras f = new fmrExtras();
-			f.MdiParent=this;
-			f.WindowState=FormWindowState.Maximized;
-			f.Show();		
+			Form formabierto = Application.OpenForms["fmrAgregarCanciones"];
+			if(formabierto!=null){
+				formabierto.BringToFront();
+				formabierto.Activate();
+			}
+			else{
+				fmrAgregarCanciones f = new fmrAgregarCanciones();
+				f.MdiParent=this;
+				f.WindowState=FormWindowState.Maximized;
+				f.Show();
+			}
+
 		}
 		
 		void TsbListadecancionesClick(object sender, EventArgs e)
 		{
-			fmrListaderolas f = new fmrListaderolas();
-			f.MdiParent=this;
-			f.WindowState=FormWindowState.Maximized;
-			f.Show();			
+			Form formabierto = Application.OpenForms["fmrListaderolas"];
+			if(formabierto!=null){
+				formabierto.BringToFront();
+				formabierto.Activate();
+			}
+			else{
+				fmrListaderolas f = new fmrListaderolas();
+				f.MdiParent=this;
+				f.WindowState=FormWindowState.Maximized;
+				f.Show();	
+			}
+					
 		}
 		
 		void TsbSalirClick(object sender, EventArgs e)
