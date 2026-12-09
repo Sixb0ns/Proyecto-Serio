@@ -67,7 +67,7 @@ namespace holymoly
 						cmb.Parameters.AddWithValue("@contraseña",txtPassword.Text.Trim());
 						int coincidencias= Convert.ToInt32(cmb.ExecuteScalar());
 						if (coincidencias>0){
-							MessageBox.Show("¡Bienvenido al sistema!\n Usuario:¡ "+ txtUsername.Text + "!","Usuario con Acces", MessageBoxButtons.OK,MessageBoxIcon.Information);
+							MessageBox.Show("¡Bienvenido al sistema!\n Usuario: "+ txtUsername.Text,"Usuario con Acces", MessageBoxButtons.OK,MessageBoxIcon.Information);
 								MDI mainprincipal = new MDI();
 								mainprincipal.Show();
 								this.Hide();
