@@ -63,7 +63,9 @@
     <Compile Include="fmrExtras.Designer.cs">
       <DependentUpon>fmrExtras.cs</DependentUpon>
     </Compile>
-    <Compile Include="fmrListaderolas.cs" />
+    <Compile Include="fmrListaderolas.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
     <Compile Include="fmrListaderolas.Designer.cs">
       <DependentUpon>fmrListaderolas.cs</DependentUpon>
     </Compile>
@@ -91,12 +93,18 @@
     <EmbeddedResource Include="fmrExtras.resx">
       <DependentUpon>fmrExtras.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="fmrListaderolas.resx">
+      <DependentUpon>fmrListaderolas.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MDI.resx">
       <DependentUpon>MDI.cs</DependentUpon>
     </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Rolas.accdb" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
