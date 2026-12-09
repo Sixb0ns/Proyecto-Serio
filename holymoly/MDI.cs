@@ -31,13 +31,23 @@ namespace holymoly
 		
 		void AcercaDeToolStripMenuItemClick(object sender, EventArgs e)
 		{
-			fmrAcercade de= new fmrAcercade();
-			de.ShowDialog();
+			
 		}
 		
 		void MiCuentaToolStripMenuItemClick(object sender, EventArgs e)
 		{
 			
+		}
+		
+		void SalirToolStripMenuItemClick(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void TsbAcercadeClick(object sender, EventArgs e)
+		{
+			fmrAcercade de= new fmrAcercade();
+			de.ShowDialog();
 		}
 	}
 }

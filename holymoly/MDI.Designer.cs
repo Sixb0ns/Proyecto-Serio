@@ -36,103 +36,107 @@ namespace holymoly
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-			this.archivoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.miCuentaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.cerrarSecionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.crearOtraCuentaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.acercaDeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.añadirCancionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.listaDeCancionesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-			this.menuStrip1.SuspendLayout();
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MDI));
+			this.toolStrip1 = new System.Windows.Forms.ToolStrip();
+			this.tsbAcercade = new System.Windows.Forms.ToolStripButton();
+			this.tsbSalir = new System.Windows.Forms.ToolStripButton();
+			this.tsbCerrarSesion = new System.Windows.Forms.ToolStripButton();
+			this.tsbañadir = new System.Windows.Forms.ToolStripButton();
+			this.tsbBorrar = new System.Windows.Forms.ToolStripButton();
+			this.tsbListadecanciones = new System.Windows.Forms.ToolStripButton();
+			this.toolStrip1.SuspendLayout();
 			this.SuspendLayout();
 			// 
-			// menuStrip1
+			// toolStrip1
 			// 
-			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-									this.archivoToolStripMenuItem,
-									this.miCuentaToolStripMenuItem,
-									this.acercaDeToolStripMenuItem});
-			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
-			this.menuStrip1.Name = "menuStrip1";
-			this.menuStrip1.Padding = new System.Windows.Forms.Padding(4, 1, 0, 1);
-			this.menuStrip1.Size = new System.Drawing.Size(540, 24);
-			this.menuStrip1.TabIndex = 0;
-			this.menuStrip1.Text = "menuStrip1";
+			this.toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+									this.tsbAcercade,
+									this.tsbSalir,
+									this.tsbCerrarSesion,
+									this.tsbañadir,
+									this.tsbBorrar,
+									this.tsbListadecanciones});
+			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
+			this.toolStrip1.Name = "toolStrip1";
+			this.toolStrip1.Size = new System.Drawing.Size(810, 25);
+			this.toolStrip1.TabIndex = 1;
+			this.toolStrip1.Text = "toolStrip1";
 			// 
-			// archivoToolStripMenuItem
+			// tsbAcercade
 			// 
-			this.archivoToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-									this.añadirCancionToolStripMenuItem,
-									this.listaDeCancionesToolStripMenuItem});
-			this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-			this.archivoToolStripMenuItem.Size = new System.Drawing.Size(60, 22);
-			this.archivoToolStripMenuItem.Text = "&Archivo";
+			this.tsbAcercade.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbAcercade.Image = ((System.Drawing.Image)(resources.GetObject("tsbAcercade.Image")));
+			this.tsbAcercade.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbAcercade.Name = "tsbAcercade";
+			this.tsbAcercade.Size = new System.Drawing.Size(23, 22);
+			this.tsbAcercade.Text = "toolStripButton1";
+			this.tsbAcercade.Click += new System.EventHandler(this.TsbAcercadeClick);
 			// 
-			// miCuentaToolStripMenuItem
+			// tsbSalir
 			// 
-			this.miCuentaToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-									this.cerrarSecionToolStripMenuItem,
-									this.crearOtraCuentaToolStripMenuItem});
-			this.miCuentaToolStripMenuItem.Name = "miCuentaToolStripMenuItem";
-			this.miCuentaToolStripMenuItem.Size = new System.Drawing.Size(74, 22);
-			this.miCuentaToolStripMenuItem.Text = "&Mi Cuenta";
-			this.miCuentaToolStripMenuItem.Click += new System.EventHandler(this.MiCuentaToolStripMenuItemClick);
+			this.tsbSalir.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbSalir.Image = ((System.Drawing.Image)(resources.GetObject("tsbSalir.Image")));
+			this.tsbSalir.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbSalir.Name = "tsbSalir";
+			this.tsbSalir.Size = new System.Drawing.Size(23, 22);
+			this.tsbSalir.Text = "toolStripButton1";
 			// 
-			// cerrarSecionToolStripMenuItem
+			// tsbCerrarSesion
 			// 
-			this.cerrarSecionToolStripMenuItem.Name = "cerrarSecionToolStripMenuItem";
-			this.cerrarSecionToolStripMenuItem.Size = new System.Drawing.Size(165, 22);
-			this.cerrarSecionToolStripMenuItem.Text = "C&errar secion";
+			this.tsbCerrarSesion.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbCerrarSesion.Image = ((System.Drawing.Image)(resources.GetObject("tsbCerrarSesion.Image")));
+			this.tsbCerrarSesion.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbCerrarSesion.Name = "tsbCerrarSesion";
+			this.tsbCerrarSesion.Size = new System.Drawing.Size(23, 22);
+			this.tsbCerrarSesion.Text = "toolStripButton1";
 			// 
-			// crearOtraCuentaToolStripMenuItem
+			// tsbañadir
 			// 
-			this.crearOtraCuentaToolStripMenuItem.Name = "crearOtraCuentaToolStripMenuItem";
-			this.crearOtraCuentaToolStripMenuItem.Size = new System.Drawing.Size(165, 22);
-			this.crearOtraCuentaToolStripMenuItem.Text = "C&rear otra cuenta";
+			this.tsbañadir.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbañadir.Image = ((System.Drawing.Image)(resources.GetObject("tsbañadir.Image")));
+			this.tsbañadir.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbañadir.Name = "tsbañadir";
+			this.tsbañadir.Size = new System.Drawing.Size(23, 22);
+			this.tsbañadir.Text = "toolStripButton1";
 			// 
-			// acercaDeToolStripMenuItem
+			// tsbBorrar
 			// 
-			this.acercaDeToolStripMenuItem.Name = "acercaDeToolStripMenuItem";
-			this.acercaDeToolStripMenuItem.Size = new System.Drawing.Size(80, 22);
-			this.acercaDeToolStripMenuItem.Text = "A&cerca de...";
-			this.acercaDeToolStripMenuItem.Click += new System.EventHandler(this.AcercaDeToolStripMenuItemClick);
+			this.tsbBorrar.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbBorrar.Image = ((System.Drawing.Image)(resources.GetObject("tsbBorrar.Image")));
+			this.tsbBorrar.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbBorrar.Name = "tsbBorrar";
+			this.tsbBorrar.Size = new System.Drawing.Size(23, 22);
+			this.tsbBorrar.Text = "toolStripButton1";
 			// 
-			// añadirCancionToolStripMenuItem
+			// tsbListadecanciones
 			// 
-			this.añadirCancionToolStripMenuItem.Name = "añadirCancionToolStripMenuItem";
-			this.añadirCancionToolStripMenuItem.Size = new System.Drawing.Size(173, 22);
-			this.añadirCancionToolStripMenuItem.Text = "A&ñadir Cancion";
-			// 
-			// listaDeCancionesToolStripMenuItem
-			// 
-			this.listaDeCancionesToolStripMenuItem.Name = "listaDeCancionesToolStripMenuItem";
-			this.listaDeCancionesToolStripMenuItem.Size = new System.Drawing.Size(173, 22);
-			this.listaDeCancionesToolStripMenuItem.Text = "&Lista De Canciones";
+			this.tsbListadecanciones.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+			this.tsbListadecanciones.Image = ((System.Drawing.Image)(resources.GetObject("tsbListadecanciones.Image")));
+			this.tsbListadecanciones.ImageTransparentColor = System.Drawing.Color.Magenta;
+			this.tsbListadecanciones.Name = "tsbListadecanciones";
+			this.tsbListadecanciones.Size = new System.Drawing.Size(23, 22);
+			this.tsbListadecanciones.Text = "toolStripButton1";
 			// 
 			// MDI
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(540, 331);
-			this.Controls.Add(this.menuStrip1);
-			this.MainMenuStrip = this.menuStrip1;
-			this.Margin = new System.Windows.Forms.Padding(2);
+			this.ClientSize = new System.Drawing.Size(810, 509);
+			this.Controls.Add(this.toolStrip1);
 			this.Name = "MDI";
 			this.Text = "MDI";
 			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-			this.menuStrip1.ResumeLayout(false);
-			this.menuStrip1.PerformLayout();
+			this.toolStrip1.ResumeLayout(false);
+			this.toolStrip1.PerformLayout();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.ToolStripMenuItem listaDeCancionesToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem añadirCancionToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem crearOtraCuentaToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem cerrarSecionToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem miCuentaToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem acercaDeToolStripMenuItem;
-		private System.Windows.Forms.ToolStripMenuItem archivoToolStripMenuItem;
-		private System.Windows.Forms.MenuStrip menuStrip1;
+		private System.Windows.Forms.ToolStripButton tsbListadecanciones;
+		private System.Windows.Forms.ToolStripButton tsbBorrar;
+		private System.Windows.Forms.ToolStripButton tsbañadir;
+		private System.Windows.Forms.ToolStripButton tsbCerrarSesion;
+		private System.Windows.Forms.ToolStripButton tsbSalir;
+		private System.Windows.Forms.ToolStripButton tsbAcercade;
+		private System.Windows.Forms.ToolStrip toolStrip1;
 	}
 }
