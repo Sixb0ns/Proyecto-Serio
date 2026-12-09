@@ -90,5 +90,7 @@ namespace holymoly
 			CrearCuenta xd= new CrearCuenta();
 			xd.ShowDialog();
 		}
+		
+
 	}
 }
