@@ -55,6 +55,10 @@
     <Compile Include="fmrAcercade.Designer.cs">
       <DependentUpon>fmrAcercade.cs</DependentUpon>
     </Compile>
+    <Compile Include="fmrAgregarCanciones.cs" />
+    <Compile Include="fmrAgregarCanciones.Designer.cs">
+      <DependentUpon>fmrAgregarCanciones.cs</DependentUpon>
+    </Compile>
     <Compile Include="fmrExtras.cs" />
     <Compile Include="fmrExtras.Designer.cs">
       <DependentUpon>fmrExtras.cs</DependentUpon>
