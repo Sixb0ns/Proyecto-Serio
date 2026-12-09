@@ -29,25 +29,49 @@ namespace holymoly
 			//
 		}
 		
-		void AcercaDeToolStripMenuItemClick(object sender, EventArgs e)
-		{
-			
-		}
-		
-		void MiCuentaToolStripMenuItemClick(object sender, EventArgs e)
-		{
-			
-		}
-		
-		void SalirToolStripMenuItemClick(object sender, EventArgs e)
-		{
-			
-		}
-		
 		void TsbAcercadeClick(object sender, EventArgs e)
 		{
-			fmrAcercade de= new fmrAcercade();
-			de.ShowDialog();
+			fmrAcercade f = new fmrAcercade();
+			f.MdiParent=this;
+			f.WindowState=FormWindowState.Maximized;
+			f.Show();
+		}
+		
+		void TsbCerrarSesionClick(object sender, EventArgs e)
+		{
+			MainForm f = new MainForm();
+			f.MdiParent=this;
+			f.WindowState=FormWindowState.Maximized;
+			f.Show();
+		}
+		
+		void TsbañadirClick(object sender, EventArgs e)
+		{
+			fmrAgregarCanciones f = new fmrAgregarCanciones();
+			f.MdiParent=this;
+			f.WindowState=FormWindowState.Maximized;
+			f.Show();
+		}
+		
+		void TsbBorrarClick(object sender, EventArgs e)
+		{
+			fmrExtras f = new fmrExtras();
+			f.MdiParent=this;
+			f.WindowState=FormWindowState.Maximized;
+			f.Show();		
+		}
+		
+		void TsbListadecancionesClick(object sender, EventArgs e)
+		{
+			fmrListaderolas f = new fmrListaderolas();
+			f.MdiParent=this;
+			f.WindowState=FormWindowState.Maximized;
+			f.Show();			
+		}
+		
+		void TsbSalirClick(object sender, EventArgs e)
+		{
+			Application.Exit();
 		}
 	}
 }
