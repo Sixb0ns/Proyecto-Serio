@@ -63,6 +63,10 @@
     <Compile Include="fmrExtras.Designer.cs">
       <DependentUpon>fmrExtras.cs</DependentUpon>
     </Compile>
+    <Compile Include="fmrListaderolas.cs" />
+    <Compile Include="fmrListaderolas.Designer.cs">
+      <DependentUpon>fmrListaderolas.cs</DependentUpon>
+    </Compile>
     <Compile Include="MainForm.cs" />
     <Compile Include="MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
@@ -80,6 +84,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="fmrAcercade.resx">
       <DependentUpon>fmrAcercade.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fmrAgregarCanciones.resx">
+      <DependentUpon>fmrAgregarCanciones.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="fmrExtras.resx">
       <DependentUpon>fmrExtras.cs</DependentUpon>

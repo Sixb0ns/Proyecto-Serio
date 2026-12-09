@@ -58,7 +58,7 @@ namespace holymoly
 									this.tsbListadecanciones});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(810, 25);
+			this.toolStrip1.Size = new System.Drawing.Size(720, 25);
 			this.toolStrip1.TabIndex = 1;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
@@ -80,6 +80,7 @@ namespace holymoly
 			this.tsbSalir.Name = "tsbSalir";
 			this.tsbSalir.Size = new System.Drawing.Size(23, 22);
 			this.tsbSalir.Text = "toolStripButton1";
+			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// tsbCerrarSesion
 			// 
@@ -89,6 +90,7 @@ namespace holymoly
 			this.tsbCerrarSesion.Name = "tsbCerrarSesion";
 			this.tsbCerrarSesion.Size = new System.Drawing.Size(23, 22);
 			this.tsbCerrarSesion.Text = "toolStripButton1";
+			this.tsbCerrarSesion.Click += new System.EventHandler(this.TsbCerrarSesionClick);
 			// 
 			// tsbañadir
 			// 
@@ -98,6 +100,7 @@ namespace holymoly
 			this.tsbañadir.Name = "tsbañadir";
 			this.tsbañadir.Size = new System.Drawing.Size(23, 22);
 			this.tsbañadir.Text = "toolStripButton1";
+			this.tsbañadir.Click += new System.EventHandler(this.TsbañadirClick);
 			// 
 			// tsbBorrar
 			// 
@@ -107,6 +110,7 @@ namespace holymoly
 			this.tsbBorrar.Name = "tsbBorrar";
 			this.tsbBorrar.Size = new System.Drawing.Size(23, 22);
 			this.tsbBorrar.Text = "toolStripButton1";
+			this.tsbBorrar.Click += new System.EventHandler(this.TsbBorrarClick);
 			// 
 			// tsbListadecanciones
 			// 
@@ -116,13 +120,16 @@ namespace holymoly
 			this.tsbListadecanciones.Name = "tsbListadecanciones";
 			this.tsbListadecanciones.Size = new System.Drawing.Size(23, 22);
 			this.tsbListadecanciones.Text = "toolStripButton1";
+			this.tsbListadecanciones.Click += new System.EventHandler(this.TsbListadecancionesClick);
 			// 
 			// MDI
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(810, 509);
+			this.ClientSize = new System.Drawing.Size(720, 407);
 			this.Controls.Add(this.toolStrip1);
+			this.IsMdiContainer = true;
+			this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.Name = "MDI";
 			this.Text = "MDI";
 			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
