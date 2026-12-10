@@ -37,25 +37,27 @@ namespace holymoly
 			using(OleDbConnection conn = new OleDbConnection(cadenaConexion)){
 				try{
 					conn.Open();
-					string query= "INSERT INTO Rolas (Cancion,Artista,Fecha,Duracion) VALUES (?,?,?,?)";
+					string query= "INSERT INTO Rolas (Cancion,Artista,Publicacion,Duracion) VALUES (?,?,?,?)";
 					using(OleDbCommand cmb = new OleDbCommand(query,conn)){
 						cmb.Parameters.AddWithValue("@Cancion", txtNombre.Text.Trim());
 						cmb.Parameters.AddWithValue("@Artista",txtArtista.Text.Trim());
-						cmb.Parameters.AddWithValue("@Fecha",dtpFecha.Value.Date);
+						cmb.Parameters.Add("@Fecha", OleDbType.Date).Value = dtpFecha.Value.Date;
 						cmb.Parameters.AddWithValue("@Duracion",txtDuracion.Text.Trim());
 						
 						cmb.ExecuteNonQuery();
 						
-						MessageBox.Show("Cancion añadida correctamente!"+ MessageBoxButtons.OK+MessageBoxIcon.Information);
+						txtArtista.Clear();
+						txtDuracion.Clear();
+						txtNombre.Clear();
+						txtNombre.Focus();
+			
+						MessageBox.Show("¡Canción añadida correctamente!", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
 					}
 				}
 					catch (Exception ex) {
-					    MessageBox.Show("Error de conexión: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+					    MessageBox.Show("Error de conexión: "+ex.Message,"Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
 					}
 				}
-			txtArtista.Clear();
-			txtDuracion.Clear();
-			txtNombre.Focus();
 		}
 		
 		private bool nombre()
