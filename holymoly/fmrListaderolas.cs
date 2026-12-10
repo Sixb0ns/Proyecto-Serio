@@ -55,9 +55,9 @@ namespace holymoly
 	            try
 	            {
 	                conn.Open();
-	                string query = "DELETE FROM Rolas WHERE Id = ?";
+	                string query = "DELETE FROM Rolas WHERE Cancion = ?";
 	                using (OleDbCommand cmd = new OleDbCommand(query, conn)){
-	                    cmd.Parameters.AddWithValue("@nombre", txtcancion.Text);
+	                    cmd.Parameters.AddWithValue("@Cancion", txtcancion.Text);
 	                    cmd.ExecuteNonQuery();
 	                }
 	                MessageBox.Show("Canción eliminada correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -73,7 +73,7 @@ namespace holymoly
 		void DgvCancionesCellClick(object sender, DataGridViewCellEventArgs e)
 		{
 			if (e.RowIndex >= 0){
-		        txtcancion.Text = dgvCanciones.Rows[e.RowIndex].Cells[1].ToString();
+				txtcancion.Text = dgvCanciones.Rows[e.RowIndex].Cells[1].Value.ToString();
 		    }
 		}
 	}
