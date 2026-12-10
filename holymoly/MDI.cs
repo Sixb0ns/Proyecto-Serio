@@ -90,5 +90,21 @@ namespace holymoly
 		{
 			Application.Exit();
 		}
+		
+		void TsbListadeusersClick(object sender, EventArgs e)
+		{
+			Form formabierto = Application.OpenForms["fmrUsers"];
+			if(formabierto!=null){
+				formabierto.BringToFront();
+				formabierto.Activate();
+			}
+			else{
+				fmrUsers f = new fmrUsers();
+				f.MdiParent=this;
+				f.FormBorderStyle = FormBorderStyle.FixedSingle;
+				f.MaximizeBox = false;
+				f.Show();	
+			}
+		}
 	}
 }

@@ -69,6 +69,8 @@
     <Compile Include="fmrListaderolas.Designer.cs">
       <DependentUpon>fmrListaderolas.cs</DependentUpon>
     </Compile>
+    <Compile Include="fmrUsers.cs" />
+    <Compile Include="fmrUsers.Designer.cs" />
     <Compile Include="MainForm.cs" />
     <Compile Include="MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
@@ -96,6 +98,7 @@
     <EmbeddedResource Include="fmrListaderolas.resx">
       <DependentUpon>fmrListaderolas.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="fmrUsers.resx" />
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
