@@ -37,7 +37,7 @@ namespace holymoly
 					OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
 					DataTable dt = new DataTable();
 					da.Fill(dt);
-					dataGridView1.DataSource = dt;
+					dgvCanciones.DataSource = dt;
 				}
 				catch (Exception ex){
 					MessageBox.Show("ERROR DE CONECION CON LA BASE DE DATOS:\n" + ex.Message, "ERROR CRITICO", MessageBoxButtons.OK, MessageBoxIcon.Error);
