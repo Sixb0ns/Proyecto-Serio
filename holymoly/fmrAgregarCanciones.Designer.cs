@@ -36,72 +36,65 @@ namespace holymoly
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.components = new System.ComponentModel.Container();
 			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(fmrAgregarCanciones));
 			this.label4 = new System.Windows.Forms.Label();
-			this.textBox1 = new System.Windows.Forms.TextBox();
-			this.textBox2 = new System.Windows.Forms.TextBox();
-			this.textBox3 = new System.Windows.Forms.TextBox();
-			this.textBox4 = new System.Windows.Forms.TextBox();
+			this.txtNombre = new System.Windows.Forms.TextBox();
+			this.txtArtista = new System.Windows.Forms.TextBox();
+			this.txtDuracion = new System.Windows.Forms.TextBox();
 			this.label3 = new System.Windows.Forms.Label();
 			this.label5 = new System.Windows.Forms.Label();
-			this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
+			this.dtpFecha = new System.Windows.Forms.DateTimePicker();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
 			this.btnAgregar = new System.Windows.Forms.Button();
+			this.erpError = new System.Windows.Forms.ErrorProvider(this.components);
+			((System.ComponentModel.ISupportInitialize)(this.erpError)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// label4
 			// 
 			this.label4.BackColor = System.Drawing.Color.Transparent;
 			this.label4.Font = new System.Drawing.Font("Perpetua Titling MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.Location = new System.Drawing.Point(254, 265);
-			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label4.Location = new System.Drawing.Point(339, 326);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(75, 19);
+			this.label4.Size = new System.Drawing.Size(100, 23);
 			this.label4.TabIndex = 3;
 			this.label4.Text = "ID";
 			this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
-			// textBox1
+			// txtNombre
 			// 
-			this.textBox1.Location = new System.Drawing.Point(331, 90);
-			this.textBox1.Margin = new System.Windows.Forms.Padding(2);
-			this.textBox1.Name = "textBox1";
-			this.textBox1.Size = new System.Drawing.Size(181, 20);
-			this.textBox1.TabIndex = 4;
+			this.txtNombre.Location = new System.Drawing.Point(441, 111);
+			this.txtNombre.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+			this.txtNombre.Name = "txtNombre";
+			this.txtNombre.Size = new System.Drawing.Size(240, 22);
+			this.txtNombre.TabIndex = 4;
 			// 
-			// textBox2
+			// txtArtista
 			// 
-			this.textBox2.Location = new System.Drawing.Point(331, 135);
-			this.textBox2.Margin = new System.Windows.Forms.Padding(2);
-			this.textBox2.Name = "textBox2";
-			this.textBox2.Size = new System.Drawing.Size(181, 20);
-			this.textBox2.TabIndex = 5;
+			this.txtArtista.Location = new System.Drawing.Point(441, 166);
+			this.txtArtista.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+			this.txtArtista.Name = "txtArtista";
+			this.txtArtista.Size = new System.Drawing.Size(240, 22);
+			this.txtArtista.TabIndex = 5;
 			// 
-			// textBox3
+			// txtDuracion
 			// 
-			this.textBox3.Location = new System.Drawing.Point(279, 243);
-			this.textBox3.Margin = new System.Windows.Forms.Padding(2);
-			this.textBox3.Name = "textBox3";
-			this.textBox3.Size = new System.Drawing.Size(76, 20);
-			this.textBox3.TabIndex = 6;
-			// 
-			// textBox4
-			// 
-			this.textBox4.Location = new System.Drawing.Point(435, 217);
-			this.textBox4.Margin = new System.Windows.Forms.Padding(2);
-			this.textBox4.Name = "textBox4";
-			this.textBox4.Size = new System.Drawing.Size(76, 20);
-			this.textBox4.TabIndex = 7;
+			this.txtDuracion.Location = new System.Drawing.Point(580, 267);
+			this.txtDuracion.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+			this.txtDuracion.Name = "txtDuracion";
+			this.txtDuracion.Size = new System.Drawing.Size(100, 22);
+			this.txtDuracion.TabIndex = 7;
 			// 
 			// label3
 			// 
 			this.label3.BackColor = System.Drawing.Color.Transparent;
 			this.label3.Font = new System.Drawing.Font("Perpetua Titling MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(196, 136);
-			this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label3.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label3.Location = new System.Drawing.Point(458, 266);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(87, 19);
+			this.label3.Size = new System.Drawing.Size(116, 23);
 			this.label3.TabIndex = 9;
 			this.label3.Text = "Duracion";
 			this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -110,29 +103,30 @@ namespace holymoly
 			// 
 			this.label5.BackColor = System.Drawing.Color.Transparent;
 			this.label5.Font = new System.Drawing.Font("Perpetua Titling MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label5.Location = new System.Drawing.Point(196, 156);
-			this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label5.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label5.Location = new System.Drawing.Point(292, 215);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(87, 19);
+			this.label5.Size = new System.Drawing.Size(116, 23);
 			this.label5.TabIndex = 10;
 			this.label5.Text = "Fecha";
 			this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
 			// 
-			// dateTimePicker1
+			// dtpFecha
 			// 
-			this.dateTimePicker1.Location = new System.Drawing.Point(311, 174);
-			this.dateTimePicker1.Name = "dateTimePicker1";
-			this.dateTimePicker1.Size = new System.Drawing.Size(200, 20);
-			this.dateTimePicker1.TabIndex = 11;
+			this.dtpFecha.Location = new System.Drawing.Point(415, 214);
+			this.dtpFecha.Margin = new System.Windows.Forms.Padding(4);
+			this.dtpFecha.Name = "dtpFecha";
+			this.dtpFecha.Size = new System.Drawing.Size(265, 22);
+			this.dtpFecha.TabIndex = 11;
 			// 
 			// label2
 			// 
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("Perpetua Titling MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(172, 115);
-			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label2.Location = new System.Drawing.Point(335, 165);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(75, 19);
+			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 12;
 			this.label2.Text = "Artista";
 			this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -141,10 +135,10 @@ namespace holymoly
 			// 
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("Perpetua Titling MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(263, 91);
-			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+			this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label1.Location = new System.Drawing.Point(339, 110);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(75, 19);
+			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 13;
 			this.label1.Text = "Nombre";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -153,44 +147,50 @@ namespace holymoly
 			// 
 			this.btnAgregar.BackColor = System.Drawing.Color.Transparent;
 			this.btnAgregar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnAgregar.Location = new System.Drawing.Point(423, 294);
+			this.btnAgregar.Location = new System.Drawing.Point(564, 362);
+			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnAgregar.Name = "btnAgregar";
-			this.btnAgregar.Size = new System.Drawing.Size(75, 38);
+			this.btnAgregar.Size = new System.Drawing.Size(100, 47);
 			this.btnAgregar.TabIndex = 14;
 			this.btnAgregar.Text = "Agregar";
 			this.btnAgregar.UseVisualStyleBackColor = false;
+			this.btnAgregar.Click += new System.EventHandler(this.BtnAgregarClick);
+			// 
+			// erpError
+			// 
+			this.erpError.ContainerControl = this;
 			// 
 			// fmrAgregarCanciones
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(523, 344);
+			this.ClientSize = new System.Drawing.Size(697, 423);
 			this.Controls.Add(this.btnAgregar);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.label2);
-			this.Controls.Add(this.dateTimePicker1);
+			this.Controls.Add(this.dtpFecha);
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.label3);
-			this.Controls.Add(this.textBox4);
-			this.Controls.Add(this.textBox3);
-			this.Controls.Add(this.textBox2);
-			this.Controls.Add(this.textBox1);
+			this.Controls.Add(this.txtDuracion);
+			this.Controls.Add(this.txtArtista);
+			this.Controls.Add(this.txtNombre);
 			this.Controls.Add(this.label4);
-			this.Margin = new System.Windows.Forms.Padding(2);
+			this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.Name = "fmrAgregarCanciones";
 			this.Text = "fmrAgregarCanciones";
+			((System.ComponentModel.ISupportInitialize)(this.erpError)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.ErrorProvider erpError;
 		private System.Windows.Forms.Button btnAgregar;
-		private System.Windows.Forms.DateTimePicker dateTimePicker1;
+		private System.Windows.Forms.DateTimePicker dtpFecha;
 		private System.Windows.Forms.Label label5;
-		private System.Windows.Forms.TextBox textBox4;
-		private System.Windows.Forms.TextBox textBox3;
-		private System.Windows.Forms.TextBox textBox2;
-		private System.Windows.Forms.TextBox textBox1;
+		private System.Windows.Forms.TextBox txtDuracion;
+		private System.Windows.Forms.TextBox txtArtista;
+		private System.Windows.Forms.TextBox txtNombre;
 		private System.Windows.Forms.Label label4;
 		private System.Windows.Forms.Label label3;
 		private System.Windows.Forms.Label label2;
