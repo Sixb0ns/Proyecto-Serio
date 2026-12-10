@@ -78,7 +78,7 @@ namespace holymoly
 			this.txtNombreCancion.Name = "txtNombreCancion";
 			this.txtNombreCancion.Size = new System.Drawing.Size(418, 26);
 			this.txtNombreCancion.TabIndex = 3;
-			this.txtNombreCancion.TextChanged += new System.EventHandler(this.TextBox1TextChanged);
+			this.txtNombreCancion.TextChanged += new System.EventHandler(this.txtNombreCancionTextChanged);
 			// 
 			// fmrListaderolas
 			// 
