@@ -121,17 +121,17 @@
   <data name="btnRegistrar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6
-        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACNUlE
-        QVRYR+3Xz0sUcRjH8SkrXZZ21g6dvO2yy+4hKCsEDSE0qIuH8GZkdCgEoT/Am16L8BAEnQpJ6NJfER3q
-        0FEEOxQFiuaPEENK35/lWVnl2dGdmb31gRfL7n6f59l1Zr47Bq2kWq3WdaKCWxhGEWdhK9sQNYcG38V7
-        fMVvbGER87iDM7CqlKKG6MZzaOheE78wjfOw6oRRI5zDM/yFN7jRLqZwGtYlQdQEI9iAN9CzjAFYl5hR
-        A+iYvoM3KMoLnIJ1ixEVowcL8IZE+YwLsG4xomL0YRPekCg/UIZ1ixEV4xp0dntDonyD9gfrFiMqxkV8
-        gTckygfkYN1iRMXQ5fQK3pAoM6j1SBRr0o+f8AZ5tEtegnVJEDWBLqdJRO2CdTpf7iH5t6/HmunH5jFW
-        4A2W7xhDB6w6YdQIXbiJl9Au5w0XfQCtGYJqrEuMqNj04i1a2Yq1dg6XUevTUqxIf8Zx6ITyhpyEanU+
-        nPyQaKEVPEEr37qZdUzg+A+hBeY+4ux+zehDHH9l2IIrWILXKAkdDp1PNu1I9AZ04/EGXoM0vIZu62xq
-        Q/QibmAVXnEadFgHYVMtesHMwitM01PU5h3EXgjxEV5Rmj7h8I2KnuAq1uAVpUlXxHXYdKIn0D8YO/CK
-        0vQHt2HTiZ7gAbyCtP2rVCraZ2w6KZfLQbFYfMQbtUV6bId670Kh8LBUKtl0ks1mg0wmMxqG4VY+n9/m
-        sS2s9yazRjTzaEIMYLDNNCOH/yFBsA89FhDy2s3c7wAAAABJRU5ErkJggg==
+        JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAACXBIWXMAAAsTAAALEwEAmpwYAAACHklE
+        QVRYR+WXPWsUURSGr8ZohsXMamGVbpdd5ikC8SMIRgISA9qkCHaKEQslEPAH2GmriIUQsFLEQBp/hVho
+        kTIIWkQUFKMmIoYQlWPOmOHuGWY2e6fywMPC7j3nfed+nLnrXBcBpBwAEmASOAs0gX75rbLICE8Dz4C3
+        wHdgHXgNLADngX3Bjaj4IeCeiv7O4QtwCzgYzISK7wfuAluGqM8mcBPYG8SEGpgCvhlieXwExno2oOKy
+        pouGSBEPgD09mVADQ8CyIVDEK+BwCAMngTVDoIj3QDuEgRO6u32BIla0P/hly4caOAIsGQJFPAcGQxiQ
+        4/TQECjitub7ZbsLLXIK+GCI5CFdcrhncQk1IMdprqALpsh+uRTk6dPQYvKyuQ58MkRT3gEXgb7Q4gPA
+        GWBeu5wvnDUgYyY0xy9XPtIpBI4BT7tsxTL2CTCyq6XQJJnGGd1QvkBZJFf2Q/klyYjf6PKp8/gKzJYy
+        kZn2y7vsfnmIieKToQOOAm+MIr0iyyH7yZfdDhWXi8djIzkUj/Ra58v/M3Aa+GwkhkKWdbzDQGbt7xtJ
+        obnTsRf0ixh4YSSE5mXHRUUNHAdWjYTQyIkYtQzIH4yfRkJoNoBzloErxuAq+JUkifSZHQPtdts1m81r
+        SZL8HSSfVZDWbjQaV1ut1o6BWq3moii6EMfxer1e/xHHcSVo7bUoiqZE04/YOTfmnBuvGNEY9MX/3/gD
+        PRYQ8gdtZBAAAAAASUVORK5CYII=
 </value>
   </data>
   <metadata name="erpError.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
