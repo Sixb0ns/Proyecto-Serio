@@ -39,7 +39,8 @@ namespace holymoly
 			else{
 				fmrAcercade f = new fmrAcercade();
 				f.MdiParent=this;
-				f.WindowState=FormWindowState.Maximized;
+				f.FormBorderStyle = FormBorderStyle.FixedSingle;
+				f.MaximizeBox = false;
 				f.Show();
 			}
 		}
@@ -61,7 +62,8 @@ namespace holymoly
 			else{
 				fmrAgregarCanciones f = new fmrAgregarCanciones();
 				f.MdiParent=this;
-				f.WindowState=FormWindowState.Maximized;
+				f.FormBorderStyle = FormBorderStyle.FixedSingle;
+				f.MaximizeBox = false;
 				f.Show();
 			}
 
@@ -77,7 +79,8 @@ namespace holymoly
 			else{
 				fmrListaderolas f = new fmrListaderolas();
 				f.MdiParent=this;
-				f.WindowState=FormWindowState.Maximized;
+				f.FormBorderStyle = FormBorderStyle.FixedSingle;
+				f.MaximizeBox = false;
 				f.Show();	
 			}
 					

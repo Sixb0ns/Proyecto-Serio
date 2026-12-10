@@ -39,7 +39,7 @@ namespace holymoly
 			this.dgvCanciones = new System.Windows.Forms.DataGridView();
 			this.toolStrip1 = new System.Windows.Forms.ToolStrip();
 			this.label1 = new System.Windows.Forms.Label();
-			this.txtNombreCancion = new System.Windows.Forms.TextBox();
+			this.txtcancion = new System.Windows.Forms.TextBox();
 			((System.ComponentModel.ISupportInitialize)(this.dgvCanciones)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -71,21 +71,21 @@ namespace holymoly
 			this.label1.Text = "Nombre de cancion";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
 			// 
-			// txtNombreCancion
+			// txtcancion
 			// 
-			this.txtNombreCancion.Location = new System.Drawing.Point(189, 35);
-			this.txtNombreCancion.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-			this.txtNombreCancion.Name = "txtNombreCancion";
-			this.txtNombreCancion.Size = new System.Drawing.Size(418, 26);
-			this.txtNombreCancion.TabIndex = 3;
-			this.txtNombreCancion.TextChanged += new System.EventHandler(this.txtNombreCancionTextChanged);
+			this.txtcancion.Location = new System.Drawing.Point(189, 35);
+			this.txtcancion.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.txtcancion.Name = "txtcancion";
+			this.txtcancion.Size = new System.Drawing.Size(418, 26);
+			this.txtcancion.TabIndex = 3;
+			this.txtcancion.TextChanged += new System.EventHandler(this.txtcancionesTextChanged);
 			// 
 			// fmrListaderolas
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(1300, 574);
-			this.Controls.Add(this.txtNombreCancion);
+			this.Controls.Add(this.txtcancion);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.toolStrip1);
 			this.Controls.Add(this.dgvCanciones);
@@ -97,7 +97,7 @@ namespace holymoly
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.TextBox txtNombreCancion;
+		private System.Windows.Forms.TextBox txtcancion;
 		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.ToolStrip toolStrip1;
 		private System.Windows.Forms.DataGridView dgvCanciones;

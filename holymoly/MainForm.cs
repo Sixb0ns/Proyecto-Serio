@@ -92,5 +92,10 @@ namespace holymoly
 		}
 		
 
+		
+		void MainFormLoad(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }

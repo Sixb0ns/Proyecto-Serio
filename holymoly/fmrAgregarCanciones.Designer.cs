@@ -56,7 +56,7 @@ namespace holymoly
 			// 
 			this.label4.BackColor = System.Drawing.Color.Transparent;
 			this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.Location = new System.Drawing.Point(381, 408);
+			this.label4.Location = new System.Drawing.Point(436, 401);
 			this.label4.Name = "label4";
 			this.label4.Size = new System.Drawing.Size(112, 29);
 			this.label4.TabIndex = 3;
@@ -65,7 +65,7 @@ namespace holymoly
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(496, 139);
+			this.txtNombre.Location = new System.Drawing.Point(551, 132);
 			this.txtNombre.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.txtNombre.Name = "txtNombre";
 			this.txtNombre.Size = new System.Drawing.Size(270, 26);
@@ -73,7 +73,7 @@ namespace holymoly
 			// 
 			// txtArtista
 			// 
-			this.txtArtista.Location = new System.Drawing.Point(496, 208);
+			this.txtArtista.Location = new System.Drawing.Point(551, 201);
 			this.txtArtista.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.txtArtista.Name = "txtArtista";
 			this.txtArtista.Size = new System.Drawing.Size(270, 26);
@@ -81,7 +81,7 @@ namespace holymoly
 			// 
 			// txtDuracion
 			// 
-			this.txtDuracion.Location = new System.Drawing.Point(652, 334);
+			this.txtDuracion.Location = new System.Drawing.Point(707, 327);
 			this.txtDuracion.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
 			this.txtDuracion.Name = "txtDuracion";
 			this.txtDuracion.Size = new System.Drawing.Size(112, 26);
@@ -92,7 +92,7 @@ namespace holymoly
 			this.label3.BackColor = System.Drawing.Color.Transparent;
 			this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label3.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-			this.label3.Location = new System.Drawing.Point(515, 332);
+			this.label3.Location = new System.Drawing.Point(570, 325);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(130, 29);
 			this.label3.TabIndex = 9;
@@ -104,7 +104,7 @@ namespace holymoly
 			this.label5.BackColor = System.Drawing.Color.Transparent;
 			this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label5.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-			this.label5.Location = new System.Drawing.Point(330, 268);
+			this.label5.Location = new System.Drawing.Point(385, 261);
 			this.label5.Name = "label5";
 			this.label5.Size = new System.Drawing.Size(130, 29);
 			this.label5.TabIndex = 10;
@@ -113,7 +113,7 @@ namespace holymoly
 			// 
 			// dtpFecha
 			// 
-			this.dtpFecha.Location = new System.Drawing.Point(467, 268);
+			this.dtpFecha.Location = new System.Drawing.Point(522, 261);
 			this.dtpFecha.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.dtpFecha.Name = "dtpFecha";
 			this.dtpFecha.Size = new System.Drawing.Size(298, 26);
@@ -124,7 +124,7 @@ namespace holymoly
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-			this.label2.Location = new System.Drawing.Point(377, 206);
+			this.label2.Location = new System.Drawing.Point(432, 199);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(112, 29);
 			this.label2.TabIndex = 12;
@@ -136,7 +136,7 @@ namespace holymoly
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-			this.label1.Location = new System.Drawing.Point(381, 139);
+			this.label1.Location = new System.Drawing.Point(436, 132);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(112, 29);
 			this.label1.TabIndex = 13;
@@ -147,7 +147,7 @@ namespace holymoly
 			// 
 			this.btnAgregar.BackColor = System.Drawing.Color.Transparent;
 			this.btnAgregar.Font = new System.Drawing.Font("Palatino Linotype", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnAgregar.Location = new System.Drawing.Point(659, 456);
+			this.btnAgregar.Location = new System.Drawing.Point(714, 449);
 			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnAgregar.Name = "btnAgregar";
 			this.btnAgregar.Size = new System.Drawing.Size(112, 59);
@@ -166,7 +166,7 @@ namespace holymoly
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(784, 529);
+			this.ClientSize = new System.Drawing.Size(859, 529);
 			this.Controls.Add(this.btnAgregar);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.label2);

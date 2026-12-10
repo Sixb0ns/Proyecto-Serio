@@ -52,10 +52,9 @@ namespace holymoly
 			// 
 			this.btnRegistrar.Image = ((System.Drawing.Image)(resources.GetObject("btnRegistrar.Image")));
 			this.btnRegistrar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			this.btnRegistrar.Location = new System.Drawing.Point(58, 149);
-			this.btnRegistrar.Margin = new System.Windows.Forms.Padding(2);
+			this.btnRegistrar.Location = new System.Drawing.Point(108, 198);
 			this.btnRegistrar.Name = "btnRegistrar";
-			this.btnRegistrar.Size = new System.Drawing.Size(81, 29);
+			this.btnRegistrar.Size = new System.Drawing.Size(122, 45);
 			this.btnRegistrar.TabIndex = 0;
 			this.btnRegistrar.Text = "Registrar";
 			this.btnRegistrar.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -64,26 +63,30 @@ namespace holymoly
 			// 
 			// txtPassword
 			// 
-			this.txtPassword.Location = new System.Drawing.Point(89, 119);
+			this.txtPassword.Location = new System.Drawing.Point(155, 152);
+			this.txtPassword.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtPassword.Name = "txtPassword";
 			this.txtPassword.PasswordChar = '*';
-			this.txtPassword.Size = new System.Drawing.Size(162, 20);
+			this.txtPassword.Size = new System.Drawing.Size(241, 26);
 			this.txtPassword.TabIndex = 8;
 			// 
 			// txtUsername
 			// 
-			this.txtUsername.Location = new System.Drawing.Point(89, 86);
+			this.txtUsername.Location = new System.Drawing.Point(155, 101);
+			this.txtUsername.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtUsername.Name = "txtUsername";
-			this.txtUsername.Size = new System.Drawing.Size(162, 20);
+			this.txtUsername.Size = new System.Drawing.Size(241, 26);
 			this.txtUsername.TabIndex = 7;
 			// 
 			// label2
 			// 
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(5, 117);
+			this.label2.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+			this.label2.Location = new System.Drawing.Point(29, 149);
+			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(100, 23);
+			this.label2.Size = new System.Drawing.Size(150, 35);
 			this.label2.TabIndex = 6;
 			this.label2.Text = "Password";
 			this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -92,19 +95,20 @@ namespace holymoly
 			// 
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(3, 86);
+			this.label1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+			this.label1.Location = new System.Drawing.Point(25, 101);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(100, 23);
+			this.label1.Size = new System.Drawing.Size(150, 35);
 			this.label1.TabIndex = 5;
 			this.label1.Text = "Username";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			// 
 			// btnRegresar
 			// 
-			this.btnRegresar.Location = new System.Drawing.Point(182, 149);
-			this.btnRegresar.Margin = new System.Windows.Forms.Padding(2);
+			this.btnRegresar.Location = new System.Drawing.Point(294, 198);
 			this.btnRegresar.Name = "btnRegresar";
-			this.btnRegresar.Size = new System.Drawing.Size(69, 29);
+			this.btnRegresar.Size = new System.Drawing.Size(104, 45);
 			this.btnRegresar.TabIndex = 10;
 			this.btnRegresar.Text = "Cancelar";
 			this.btnRegresar.UseVisualStyleBackColor = true;
@@ -116,18 +120,17 @@ namespace holymoly
 			// 
 			// CrearCuenta
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
 			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-			this.ClientSize = new System.Drawing.Size(397, 292);
+			this.ClientSize = new System.Drawing.Size(731, 488);
 			this.Controls.Add(this.btnRegresar);
 			this.Controls.Add(this.txtPassword);
 			this.Controls.Add(this.txtUsername);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.btnRegistrar);
-			this.Margin = new System.Windows.Forms.Padding(2);
 			this.Name = "CrearCuenta";
 			this.Text = "CrearCuenta";
 			((System.ComponentModel.ISupportInitialize)(this.erpError)).EndInit();
