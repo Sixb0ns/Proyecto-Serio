@@ -37,11 +37,11 @@ namespace holymoly
 			using(OleDbConnection conn = new OleDbConnection(cadenaConexion)){
 				try{
 					conn.Open();
-					string query= "INSERT INTO Rolas (Cancion,Artista,Publicacion,Duracion) VALUES (?,?,?,?)";
+					string query= "INSERT INTO Rolas (Cancion,Artista,Fecha,Duracion) VALUES (?,?,?,?)";
 					using(OleDbCommand cmb = new OleDbCommand(query,conn)){
 						cmb.Parameters.AddWithValue("@Cancion", txtNombre.Text.Trim());
 						cmb.Parameters.AddWithValue("@Artista",txtArtista.Text.Trim());
-						cmb.Parameters.AddWithValue("@Publicacion",dtpFecha.Value.Date);
+						cmb.Parameters.AddWithValue("@Fecha",dtpFecha.Value.Date);
 						cmb.Parameters.AddWithValue("@Duracion",txtDuracion.Text.Trim());
 						
 						cmb.ExecuteNonQuery();
