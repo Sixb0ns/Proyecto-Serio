@@ -37,59 +37,57 @@ namespace holymoly
 		private void InitializeComponent()
 		{
 			this.dgvCanciones = new System.Windows.Forms.DataGridView();
-			this.toolStrip1 = new System.Windows.Forms.ToolStrip();
 			this.label1 = new System.Windows.Forms.Label();
 			this.txtcancion = new System.Windows.Forms.TextBox();
+			this.btnEliminar = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvCanciones)).BeginInit();
 			this.SuspendLayout();
 			// 
 			// dgvCanciones
 			// 
 			this.dgvCanciones.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvCanciones.Location = new System.Drawing.Point(18, 80);
-			this.dgvCanciones.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.dgvCanciones.Location = new System.Drawing.Point(12, 52);
 			this.dgvCanciones.Name = "dgvCanciones";
-			this.dgvCanciones.Size = new System.Drawing.Size(1264, 475);
+			this.dgvCanciones.Size = new System.Drawing.Size(843, 309);
 			this.dgvCanciones.TabIndex = 0;
-			// 
-			// toolStrip1
-			// 
-			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
-			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Padding = new System.Windows.Forms.Padding(0, 0, 2, 0);
-			this.toolStrip1.Size = new System.Drawing.Size(1300, 25);
-			this.toolStrip1.TabIndex = 1;
-			this.toolStrip1.Text = "toolStrip1";
+			this.dgvCanciones.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvCancionesCellClick);
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(20, 31);
-			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+			this.label1.Location = new System.Drawing.Point(11, 9);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(161, 35);
+			this.label1.Size = new System.Drawing.Size(107, 23);
 			this.label1.TabIndex = 2;
 			this.label1.Text = "Nombre de cancion";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
 			// 
 			// txtcancion
 			// 
-			this.txtcancion.Location = new System.Drawing.Point(189, 35);
-			this.txtcancion.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+			this.txtcancion.Location = new System.Drawing.Point(124, 12);
 			this.txtcancion.Name = "txtcancion";
-			this.txtcancion.Size = new System.Drawing.Size(418, 26);
+			this.txtcancion.Size = new System.Drawing.Size(280, 20);
 			this.txtcancion.TabIndex = 3;
 			this.txtcancion.TextChanged += new System.EventHandler(this.txtcancionesTextChanged);
 			// 
+			// btnEliminar
+			// 
+			this.btnEliminar.Location = new System.Drawing.Point(422, 8);
+			this.btnEliminar.Name = "btnEliminar";
+			this.btnEliminar.Size = new System.Drawing.Size(75, 23);
+			this.btnEliminar.TabIndex = 4;
+			this.btnEliminar.Text = "Borrar";
+			this.btnEliminar.UseVisualStyleBackColor = true;
+			this.btnEliminar.Click += new System.EventHandler(this.BtnEliminarClick);
+			// 
 			// fmrListaderolas
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(1300, 574);
+			this.ClientSize = new System.Drawing.Size(867, 373);
+			this.Controls.Add(this.btnEliminar);
 			this.Controls.Add(this.txtcancion);
 			this.Controls.Add(this.label1);
-			this.Controls.Add(this.toolStrip1);
 			this.Controls.Add(this.dgvCanciones);
-			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "fmrListaderolas";
 			this.Text = "fmrListaderolas";
 			this.Load += new System.EventHandler(this.FmrListaderolasLoad);
@@ -97,9 +95,9 @@ namespace holymoly
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button btnEliminar;
 		private System.Windows.Forms.TextBox txtcancion;
 		private System.Windows.Forms.Label label1;
-		private System.Windows.Forms.ToolStrip toolStrip1;
 		private System.Windows.Forms.DataGridView dgvCanciones;
 	}
 }

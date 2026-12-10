@@ -48,5 +48,33 @@ namespace holymoly
 			string filtro = txtcancion.Text.Replace("'", "''");
 			dt.DefaultView.RowFilter = string.Format("Cancion LIKE '%{0}%'", filtro);
 		}
+		
+		void BtnEliminarClick(object sender, EventArgs e)
+		{
+			using (OleDbConnection conn = new OleDbConnection(cadenaConexion)){
+	            try
+	            {
+	                conn.Open();
+	                string query = "DELETE FROM Rolas WHERE Id = ?";
+	                using (OleDbCommand cmd = new OleDbCommand(query, conn)){
+	                    cmd.Parameters.AddWithValue("@nombre", txtcancion.Text);
+	                    cmd.ExecuteNonQuery();
+	                }
+	                MessageBox.Show("Canción eliminada correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+	                	cargar();
+	            	}
+	            catch (Exception ex)
+	            {
+	                MessageBox.Show("Error al eliminar el registro:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+	            }
+        }
+		}
+		
+		void DgvCancionesCellClick(object sender, DataGridViewCellEventArgs e)
+		{
+			if (e.RowIndex >= 0){
+		        txtcancion.Text = dgvCanciones.Rows[e.RowIndex].Cells[1].ToString();
+		    }
+		}
 	}
 }
