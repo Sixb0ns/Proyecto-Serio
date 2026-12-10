@@ -53,7 +53,7 @@ namespace holymoly
 			this.btnRegistrar.Image = ((System.Drawing.Image)(resources.GetObject("btnRegistrar.Image")));
 			this.btnRegistrar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
 			this.btnRegistrar.Location = new System.Drawing.Point(58, 149);
-			this.btnRegistrar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.btnRegistrar.Margin = new System.Windows.Forms.Padding(2);
 			this.btnRegistrar.Name = "btnRegistrar";
 			this.btnRegistrar.Size = new System.Drawing.Size(81, 29);
 			this.btnRegistrar.TabIndex = 0;
@@ -102,7 +102,7 @@ namespace holymoly
 			// btnRegresar
 			// 
 			this.btnRegresar.Location = new System.Drawing.Point(182, 149);
-			this.btnRegresar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.btnRegresar.Margin = new System.Windows.Forms.Padding(2);
 			this.btnRegresar.Name = "btnRegresar";
 			this.btnRegresar.Size = new System.Drawing.Size(69, 29);
 			this.btnRegresar.TabIndex = 10;
@@ -127,7 +127,7 @@ namespace holymoly
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.btnRegistrar);
-			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.Margin = new System.Windows.Forms.Padding(2);
 			this.Name = "CrearCuenta";
 			this.Text = "CrearCuenta";
 			((System.ComponentModel.ISupportInitialize)(this.erpError)).EndInit();
