@@ -30,7 +30,7 @@ namespace holymoly
 			{
 				try{
 					conn.Open();
-					string query = "SELECT Id, Cancion, Artista, Fecha, Duracion FROM Rolas";
+					string query = "SELECT Id, Cancion, Artista, Pblicacion, Duracion FROM Rolas";
 					OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
 					dt.Clear();
 					da.Fill(dt);
@@ -75,6 +75,21 @@ namespace holymoly
 			if (e.RowIndex >= 0){
 				txtcancion.Text = dgvCanciones.Rows[e.RowIndex].Cells[1].Value.ToString();
 		    }
+		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Form formabierto = Application.OpenForms["fmrAgregarCanciones"];
+			if(formabierto!=null){
+				formabierto.BringToFront();
+				formabierto.Activate();
+			}
+			else{
+				fmrAgregarCanciones f = new fmrAgregarCanciones();
+				f.FormBorderStyle = FormBorderStyle.FixedSingle;
+				f.MaximizeBox = false;
+				f.Show();
+			}					
 		}
 	}
 }
