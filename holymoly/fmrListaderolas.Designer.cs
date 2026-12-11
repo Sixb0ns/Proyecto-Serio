@@ -36,6 +36,7 @@ namespace holymoly
 		/// </summary>
 		private void InitializeComponent()
 		{
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(fmrListaderolas));
 			this.dgvCanciones = new System.Windows.Forms.DataGridView();
 			this.label1 = new System.Windows.Forms.Label();
 			this.txtcancion = new System.Windows.Forms.TextBox();
@@ -47,34 +48,40 @@ namespace holymoly
 			// dgvCanciones
 			// 
 			this.dgvCanciones.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvCanciones.Location = new System.Drawing.Point(12, 52);
+			this.dgvCanciones.Location = new System.Drawing.Point(18, 80);
+			this.dgvCanciones.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.dgvCanciones.Name = "dgvCanciones";
-			this.dgvCanciones.Size = new System.Drawing.Size(843, 309);
+			this.dgvCanciones.Size = new System.Drawing.Size(814, 288);
 			this.dgvCanciones.TabIndex = 0;
 			this.dgvCanciones.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvCancionesCellClick);
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(11, 9);
+			this.label1.BackColor = System.Drawing.Color.Transparent;
+			this.label1.ForeColor = System.Drawing.SystemColors.ControlLightLight;
+			this.label1.Location = new System.Drawing.Point(16, 14);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(107, 23);
+			this.label1.Size = new System.Drawing.Size(160, 35);
 			this.label1.TabIndex = 2;
 			this.label1.Text = "Nombre de cancion";
 			this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
 			// 
 			// txtcancion
 			// 
-			this.txtcancion.Location = new System.Drawing.Point(124, 12);
+			this.txtcancion.Location = new System.Drawing.Point(186, 18);
+			this.txtcancion.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtcancion.Name = "txtcancion";
-			this.txtcancion.Size = new System.Drawing.Size(280, 20);
+			this.txtcancion.Size = new System.Drawing.Size(418, 26);
 			this.txtcancion.TabIndex = 3;
 			this.txtcancion.TextChanged += new System.EventHandler(this.txtcancionesTextChanged);
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(421, 12);
+			this.btnEliminar.Location = new System.Drawing.Point(612, 18);
+			this.btnEliminar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(75, 23);
+			this.btnEliminar.Size = new System.Drawing.Size(112, 35);
 			this.btnEliminar.TabIndex = 4;
 			this.btnEliminar.Text = "Borrar";
 			this.btnEliminar.UseVisualStyleBackColor = true;
@@ -82,9 +89,10 @@ namespace holymoly
 			// 
 			// button1
 			// 
-			this.button1.Location = new System.Drawing.Point(514, 12);
+			this.button1.Location = new System.Drawing.Point(732, 18);
+			this.button1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(75, 23);
+			this.button1.Size = new System.Drawing.Size(112, 35);
 			this.button1.TabIndex = 5;
 			this.button1.Text = "Editar";
 			this.button1.UseVisualStyleBackColor = true;
@@ -92,14 +100,18 @@ namespace holymoly
 			// 
 			// fmrListaderolas
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(867, 373);
+			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+			this.ClientSize = new System.Drawing.Size(865, 411);
 			this.Controls.Add(this.button1);
 			this.Controls.Add(this.btnEliminar);
 			this.Controls.Add(this.txtcancion);
 			this.Controls.Add(this.label1);
 			this.Controls.Add(this.dgvCanciones);
+			this.DoubleBuffered = true;
+			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "fmrListaderolas";
 			this.Text = "fmrListaderolas";
 			this.Load += new System.EventHandler(this.FmrListaderolasLoad);
