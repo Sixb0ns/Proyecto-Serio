@@ -12,6 +12,8 @@ namespace holymoly
 	public partial class fmrAgregarCanciones : Form
 	{
 		private string cadenaConexion =@"Provider=Microsoft.jet.OLEDB.4.0;Data Source=Rolas.mdb;";
+		public bool editar = false;
+		public int idCancion;
 		public fmrAgregarCanciones()
 		{
 			InitializeComponent();
@@ -32,26 +34,53 @@ namespace holymoly
 			if(Artista()==false) return;
 			if(Duracion()==false) return;
 			if(existe()==false) return;
+			
 			dtpFecha.Format = DateTimePickerFormat.Custom;
 			dtpFecha.CustomFormat = "dd/MM/yy";
+			
 			using(OleDbConnection conn = new OleDbConnection(cadenaConexion)){
 				try{
 					conn.Open();
-					string query= "INSERT INTO Rolas (Cancion,Artista,Publicacion,Duracion) VALUES (?,?,?,?)";
+
+            		string query;
+
+            		if(editar == false)
+            		{
+                		query = "INSERT INTO Rolas (Cancion,Artista,Publicacion,Duracion) VALUES (?,?,?,?)";
+            		}
+           			else
+            		{
+                		query = "UPDATE Rolas SET Cancion=?, Artista=?, Publicacion=?, Duracion=? WHERE ID=?";
+            		}
+           			
 					using(OleDbCommand cmb = new OleDbCommand(query,conn)){
 						cmb.Parameters.AddWithValue("@Cancion", txtNombre.Text.Trim());
 						cmb.Parameters.AddWithValue("@Artista",txtArtista.Text.Trim());
 						cmb.Parameters.Add("@Fecha", OleDbType.Date).Value = dtpFecha.Value.Date;
 						cmb.Parameters.AddWithValue("@Duracion",txtDuracion.Text.Trim());
 						
-						cmb.ExecuteNonQuery();
+						if(editar == true)
+                		{
+                    		cmb.Parameters.AddWithValue("@ID",idCancion);
+                		}
+
+                		cmb.ExecuteNonQuery();
+
+                		if(editar == false)
+                		{
+                    		MessageBox.Show("¡Canción añadida correctamente!", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                		}
+                		else
+                		{
+                    		MessageBox.Show("¡Canción modificada correctamente!", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    		editar = false;
+                    		this.Close();
+                		}
 						
 						txtArtista.Clear();
 						txtDuracion.Clear();
 						txtNombre.Clear();
 						txtNombre.Focus();
-			
-						MessageBox.Show("¡Canción añadida correctamente!", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
 					}
 				}
 					catch (Exception ex) {
@@ -102,9 +131,21 @@ namespace holymoly
 			using (OleDbConnection conn = new OleDbConnection(cadenaConexion)){
 				try{
 					conn.Open();
-					string query= "SELECT COUNT(*) FROM Rolas WHERE Cancion = ?";
+					string query;
+					if(editar == false)
+					{
+					    query = "SELECT COUNT(*) FROM Rolas WHERE Cancion = ?";
+					}
+					else
+					{
+					    query = "SELECT COUNT(*) FROM Rolas WHERE Cancion = ? AND ID <> ?";
+					}
 					using(OleDbCommand cmb = new OleDbCommand(query,conn)){
-						cmb.Parameters.AddWithValue("@Cancion", txtNombre.Text.Trim());
+						cmb.Parameters.AddWithValue("@Cancion",txtNombre.Text.Trim());
+						if(editar == true)
+						{
+						    cmb.Parameters.AddWithValue("@ID",idCancion);
+						}
 						int coincidencias = Convert.ToInt32(cmb.ExecuteScalar());
 						if (coincidencias > 0){
 							erpError.SetError(txtNombre,"Nombre de cancion existente");
