@@ -11,7 +11,7 @@ namespace holymoly
 	/// </summary>
 	public partial class fmrListaderolas : Form
 	{
-		private string cadenaConexion =@"Provider=Microsoft.jet.OLEDB.4.0;Data Source=Rolas.mdb;";
+		private string cadenaConexion = @"Provider=Microsoft.jet.OLEDB.4.0;Data Source=Rolas.mdb;";
 		
 		private DataTable dt = new DataTable();
 		public fmrListaderolas()
@@ -30,7 +30,7 @@ namespace holymoly
 			{
 				try{
 					conn.Open();
-					string query = "SELECT Id, Cancion, Artista, Pblicacion, Duracion FROM Rolas";
+					string query = "SELECT Id, Cancion, Artista, Publicacion, Duracion FROM Rolas";
 					OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
 					dt.Clear();
 					da.Fill(dt);
@@ -79,17 +79,21 @@ namespace holymoly
 		
 		void Button1Click(object sender, EventArgs e)
 		{
-			Form formabierto = Application.OpenForms["fmrAgregarCanciones"];
-			if(formabierto!=null){
-				formabierto.BringToFront();
-				formabierto.Activate();
-			}
-			else{
-				fmrAgregarCanciones f = new fmrAgregarCanciones();
-				f.FormBorderStyle = FormBorderStyle.FixedSingle;
-				f.MaximizeBox = false;
-				f.Show();
-			}					
+		    if (dgvCanciones.CurrentRow == null)
+		    {
+		        MessageBox.Show("Selecciona una canción.");
+		        return;
+		    }
+		
+		    fmrAgregarCanciones f = new fmrAgregarCanciones();
+		    f.editar = true;
+		    f.idCancion = Convert.ToInt32(dgvCanciones.CurrentRow.Cells["Id"].Value);
+		    f.txtNombre.Text = dgvCanciones.CurrentRow.Cells["Cancion"].Value.ToString();
+		    f.txtArtista.Text = dgvCanciones.CurrentRow.Cells["Artista"].Value.ToString();
+		    f.txtDuracion.Text = dgvCanciones.CurrentRow.Cells["Duracion"].Value.ToString();
+		    f.dtpFecha.Value = Convert.ToDateTime(dgvCanciones.CurrentRow.Cells["Publicacion"].Value);
+		    f.ShowDialog();
+			cargar();
 		}
 	}
 }
