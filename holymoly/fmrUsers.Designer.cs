@@ -36,6 +36,7 @@ namespace holymoly
 		/// </summary>
 		private void InitializeComponent()
 		{
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(fmrUsers));
 			this.label1 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label3 = new System.Windows.Forms.Label();
@@ -53,68 +54,82 @@ namespace holymoly
 			// 
 			// label1
 			// 
-			this.label1.Font = new System.Drawing.Font("Perpetua Titling MT", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(9, 14);
+			this.label1.BackColor = System.Drawing.Color.Transparent;
+			this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label1.Location = new System.Drawing.Point(14, 22);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(100, 20);
+			this.label1.Size = new System.Drawing.Size(150, 31);
 			this.label1.TabIndex = 2;
 			this.label1.Text = "Usuario:";
 			// 
 			// label2
 			// 
-			this.label2.Font = new System.Drawing.Font("Perpetua Titling MT", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(9, 35);
+			this.label2.BackColor = System.Drawing.Color.Transparent;
+			this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label2.Location = new System.Drawing.Point(14, 54);
+			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(100, 20);
+			this.label2.Size = new System.Drawing.Size(150, 31);
 			this.label2.TabIndex = 3;
 			this.label2.Text = "ID:";
 			// 
 			// label3
 			// 
-			this.label3.Font = new System.Drawing.Font("Perpetua Titling MT", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(9, 56);
+			this.label3.BackColor = System.Drawing.Color.Transparent;
+			this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label3.Location = new System.Drawing.Point(14, 86);
+			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(100, 20);
+			this.label3.Size = new System.Drawing.Size(150, 31);
 			this.label3.TabIndex = 4;
 			this.label3.Text = "Contraseña:";
 			// 
 			// txtUser
 			// 
-			this.txtUser.Location = new System.Drawing.Point(115, 10);
+			this.txtUser.Location = new System.Drawing.Point(172, 15);
+			this.txtUser.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtUser.Name = "txtUser";
-			this.txtUser.Size = new System.Drawing.Size(100, 20);
+			this.txtUser.Size = new System.Drawing.Size(148, 26);
 			this.txtUser.TabIndex = 5;
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(115, 54);
+			this.txtContraseña.Location = new System.Drawing.Point(172, 83);
+			this.txtContraseña.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtContraseña.Name = "txtContraseña";
-			this.txtContraseña.Size = new System.Drawing.Size(100, 20);
+			this.txtContraseña.Size = new System.Drawing.Size(148, 26);
 			this.txtContraseña.TabIndex = 6;
 			// 
 			// txtID
 			// 
-			this.txtID.Location = new System.Drawing.Point(115, 32);
+			this.txtID.Location = new System.Drawing.Point(172, 49);
+			this.txtID.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.txtID.Name = "txtID";
 			this.txtID.ReadOnly = true;
-			this.txtID.Size = new System.Drawing.Size(100, 20);
+			this.txtID.Size = new System.Drawing.Size(148, 26);
 			this.txtID.TabIndex = 7;
 			// 
 			// dgvUsuarios
 			// 
 			this.dgvUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvUsuarios.Location = new System.Drawing.Point(9, 99);
+			this.dgvUsuarios.Location = new System.Drawing.Point(69, 287);
+			this.dgvUsuarios.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.dgvUsuarios.Name = "dgvUsuarios";
-			this.dgvUsuarios.Size = new System.Drawing.Size(351, 150);
+			this.dgvUsuarios.Size = new System.Drawing.Size(667, 120);
 			this.dgvUsuarios.TabIndex = 8;
 			this.dgvUsuarios.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvUsuariosCellClick);
 			// 
 			// btnguardar
 			// 
 			this.btnguardar.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnguardar.Location = new System.Drawing.Point(221, 10);
+			this.btnguardar.Location = new System.Drawing.Point(511, 14);
+			this.btnguardar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnguardar.Name = "btnguardar";
-			this.btnguardar.Size = new System.Drawing.Size(65, 24);
+			this.btnguardar.Size = new System.Drawing.Size(98, 37);
 			this.btnguardar.TabIndex = 9;
 			this.btnguardar.Text = "Guardar";
 			this.btnguardar.UseVisualStyleBackColor = true;
@@ -123,9 +138,10 @@ namespace holymoly
 			// btneditar
 			// 
 			this.btneditar.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btneditar.Location = new System.Drawing.Point(221, 36);
+			this.btneditar.Location = new System.Drawing.Point(554, 54);
+			this.btneditar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btneditar.Name = "btneditar";
-			this.btneditar.Size = new System.Drawing.Size(65, 24);
+			this.btneditar.Size = new System.Drawing.Size(98, 37);
 			this.btneditar.TabIndex = 10;
 			this.btneditar.Text = "Editar";
 			this.btneditar.UseVisualStyleBackColor = true;
@@ -134,9 +150,10 @@ namespace holymoly
 			// btnlimpiar
 			// 
 			this.btnlimpiar.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnlimpiar.Location = new System.Drawing.Point(292, 36);
+			this.btnlimpiar.Location = new System.Drawing.Point(617, 14);
+			this.btnlimpiar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnlimpiar.Name = "btnlimpiar";
-			this.btnlimpiar.Size = new System.Drawing.Size(65, 24);
+			this.btnlimpiar.Size = new System.Drawing.Size(98, 37);
 			this.btnlimpiar.TabIndex = 12;
 			this.btnlimpiar.Text = "Limpiar";
 			this.btnlimpiar.UseVisualStyleBackColor = true;
@@ -145,9 +162,10 @@ namespace holymoly
 			// btneliminar
 			// 
 			this.btneliminar.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btneliminar.Location = new System.Drawing.Point(292, 10);
+			this.btneliminar.Location = new System.Drawing.Point(719, 14);
+			this.btneliminar.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btneliminar.Name = "btneliminar";
-			this.btneliminar.Size = new System.Drawing.Size(65, 24);
+			this.btneliminar.Size = new System.Drawing.Size(98, 37);
 			this.btneliminar.TabIndex = 11;
 			this.btneliminar.Text = "Eliminar";
 			this.btneliminar.UseVisualStyleBackColor = true;
@@ -156,9 +174,10 @@ namespace holymoly
 			// btnOff
 			// 
 			this.btnOff.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnOff.Location = new System.Drawing.Point(259, 66);
+			this.btnOff.Location = new System.Drawing.Point(660, 54);
+			this.btnOff.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.btnOff.Name = "btnOff";
-			this.btnOff.Size = new System.Drawing.Size(65, 24);
+			this.btnOff.Size = new System.Drawing.Size(98, 37);
 			this.btnOff.TabIndex = 13;
 			this.btnOff.Text = "Salir";
 			this.btnOff.UseVisualStyleBackColor = true;
@@ -166,9 +185,11 @@ namespace holymoly
 			// 
 			// fmrUsers
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(372, 261);
+			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+			this.ClientSize = new System.Drawing.Size(827, 421);
 			this.Controls.Add(this.btnOff);
 			this.Controls.Add(this.btnlimpiar);
 			this.Controls.Add(this.btneliminar);
@@ -181,6 +202,7 @@ namespace holymoly
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
+			this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
 			this.Name = "fmrUsers";
 			this.Text = "fmrUsers";
 			this.Load += new System.EventHandler(this.FmrUsersLoad);
